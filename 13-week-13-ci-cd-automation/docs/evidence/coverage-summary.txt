@@ -1,0 +1,4 @@
+﻿Ringkasan cakupan kode (lcov)
+Baris ditemukan : 825
+Baris tercakup : 414
+Persentase : 50.18%

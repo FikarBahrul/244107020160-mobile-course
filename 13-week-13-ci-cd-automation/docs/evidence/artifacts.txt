@@ -1,0 +1,12 @@
+﻿Artefak build lokal Week 13
+Tanggal : 2026-11-29 03:20:46
+Versi pubspec : 1.0.1+2
+
+File : build\app\outputs\flutter-apk\app-release.apk
+Ukuran : 54282425 bytes (51.77 MB)
+SHA256 : 67362f8789fb188f19f1dbf9d72c0d807b1c3942674ceffde09b6dd270f2b796
+
+File : build\app\outputs\bundle\release\app-release.aab
+Ukuran : 52987625 bytes (50.53 MB)
+SHA256 : f84f1dfa58c94a08bb3b94d00564461abb8e52bc4d50470ab3816b22a1f7d3df
+
