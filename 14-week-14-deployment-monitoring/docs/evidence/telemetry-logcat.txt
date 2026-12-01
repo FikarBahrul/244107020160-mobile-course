@@ -1,0 +1,2 @@
+﻿11-29 05:27:11.570  2703  2703 I flutter : TELEMETRY_FIREBASE_UNAVAILABLE PlatformException(Exception, java.lang.Exception: Failed to load FirebaseOptions from resource. Check that you have defined values.xml correctly., Cause: null, Stacktrace: java.lang.Exception: Failed to load FirebaseOptions from resource. Check that you have defined values.xml correctly.
+11-29 05:27:11.858  2703  2703 I flutter : TELEMETRY_EVENT name=beta_app_opened parameters={screen_name: home}

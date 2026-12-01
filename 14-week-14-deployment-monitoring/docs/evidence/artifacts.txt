@@ -1,0 +1,12 @@
+﻿Artefak kandidat beta Week 14
+Tanggal : 2026-11-29 05:33:20
+Versi : 1.1.0+3
+
+File : build\app\outputs\flutter-apk\app-release.apk
+Ukuran : 55318414 bytes (52.76 MB)
+SHA256 : bd6e5e03a5bdd3ac5e5ea9d9df90b956b00b5d24d1b89b0640135ade8421af2e
+
+File : build\app\outputs\bundle\release\app-release.aab
+Ukuran : 55092851 bytes (52.54 MB)
+SHA256 : a04eeaed8e33fc81403a373756c69ca2259c577cea3ac49fbbac42ea0fcb89c6
+
